@@ -1,5 +1,5 @@
 import requests
 
-record = requests.get("https://ya.ru")
+record = requests.get("https://google.com")
 
 print(record.text)
